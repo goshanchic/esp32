@@ -6,8 +6,8 @@ esp32 и гироскоп считывает: угол наклона, уско�
 Данные обрабатываются и в мобильное приложение выводится график и советы правильно ли человек выполняет данное упражнение. 
 Таким образом домашние тренировки могут дать больше профита предерживаясь советам "Виртуального тренера". 
 
-
 EU
+
 The Smart Dumbbell mobile app is written for Android in java, using the esp32 board and a gyroscope. There is a prototype of a smart dumbbell printed on a 3D printer. 
 The smart dumbbell is a device in the form of a pancake that is placed on the bar and used for exercise. 
 The esp32 and gyroscope read the angle of inclination, acceleration, and position (9 data points). 
